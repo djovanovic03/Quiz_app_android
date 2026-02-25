@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "905460412394",
+    "firebase_url": "https://quiz-rma-2022240169-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "quiz-rma-2022240169",
+    "storage_bucket": "quiz-rma-2022240169.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:905460412394:android:5274c9c031f2c6f3afcc93",
+        "android_client_info": {
+          "package_name": "com.example.quizrma"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyADLbi9Znn7P_B1tdPlefp5elL1d0FVddk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
